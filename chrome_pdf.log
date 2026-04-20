@@ -1,0 +1,3 @@
+Trying to load the allocator multiple times. This is *not* supported.
+1862262 bytes written to file /tmp/flagstone-acquisition-package/report.pdf
+[77560:10441447:0420/164930.866934:ERROR:chrome/browser/web_applications/externally_managed_app_manager.cc:680] https://mail.google.com/mail/installwebapp?usp=chrome_default from install source 1 failed to install with reason 21
